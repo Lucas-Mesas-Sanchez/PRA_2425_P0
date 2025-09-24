@@ -4,7 +4,7 @@
 using namespace std;
 
 int main(void){
-r1 = BrazoRobotico();
+BrazoRobotico r1;
 
 cout<<"Posiccion inicial: ("<<r1.get_x()<<", "<<r1.get_y()<<", "<<r1.get_z()<<" )"<<endl;
 cout<<"Moviendo..."<<endl;
